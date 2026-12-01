@@ -2,7 +2,7 @@
 
 <p align="center"><img src="cards/contributions.svg" width="100%" alt="Contribution heatmap for the last year: 179 contributions."></p>
 
-<p align="center"><img src="cards/activity.svg" width="100%" alt="Contributions per month over the last year: Dec 2, Jan 0, Feb 0, Mar 26, Apr 23, May 6, Jun 31, Jul 1, Aug 24, Sep 59, Oct 4, Nov 3. Longest streak 9 days, 38 active days, busiest day 2 Jun 2026 with 16 contributions."></p>
+<p align="center"><img src="cards/activity.svg" width="100%" alt="Contributions per month over the last year: Jan 0, Feb 0, Mar 26, Apr 23, May 6, Jun 31, Jul 1, Aug 24, Sep 59, Oct 4, Nov 3, Dec 0. Longest streak 9 days, 38 active days, busiest day 2 Jun 2026 with 16 contributions."></p>
 
 <p align="center">
 <a href="https://github.com/Pravallika2789?tab=repositories"><img src="cards/tile-build.svg" width="32.5%" alt="Build. 26 public repositories. Web apps and system tools in TypeScript, JavaScript and Java."></a>
